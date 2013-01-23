@@ -1,1 +1,1 @@
-Welcome to the nifty-gui wiki!
+Welcome ta tha nifty-gui wiki!
