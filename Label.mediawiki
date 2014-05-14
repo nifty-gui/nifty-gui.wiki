@@ -1,0 +1,52 @@
+== Label ==
+
+[[/images/Standard-controls-label.png]]
+
+=== Description ===
+
+The Label displays text that can be changed from Java. It can be dynamically created from Java with the LabelBuilder and created from Nifty XML with the Standard <control> Tag.
+
+=== Java API ===
+
+[http://nifty-gui.sourceforge.net/projects/1.3/nifty-default-controls/apidocs/de/lessvoid/nifty/controls/Label.html Label]
+
+=== Standard Parameters ===
+
+The following table describes all Label parameters.
+
+{| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width:100%"
+|- valign="top" style="background-color: #ddd; font-weight:bold"
+| Name
+| Datatype
+| Default
+| Description
+|- valign="top"
+| text
+| String
+| ""
+| The initial label text to display.
+|- valign="top"
+| color
+| String
+| (not set, default value derived from nifty-label Style)
+| The color of the Label.
+|}
+
+=== EventBus Notification ===
+
+There is no EventBus Notification necessary for the Label control.
+
+=== Java Builder Example ===
+```java
+// Using the builder pattern
+control(new LabelBuilder("keyEventLabelId", "Label Text:");
+```
+
+=== XML Example ===
+```xml
+<!-- simple label -->
+<control name="label" text="hello" />
+```
+
+
+[[Nifty Controls|Back to Nifty Standard Controls (Nifty 1.3)]]

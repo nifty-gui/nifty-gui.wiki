@@ -1,0 +1,51 @@
+== DropDown ==
+
+[[/images/Standard-controls-dropdown.png]]
+
+=== Description ===
+
+The DropDown control displays a single item which can be changed to some other value when clicking on the control. DropDown creation is dynamically possible from Java with the DropDownBuilder as well as from XML using Niftys Standard <control> Tag.
+
+=== Java API ===
+
+[http://nifty-gui.sourceforge.net/projects/1.3/nifty-default-controls/apidocs/de/lessvoid/nifty/controls/DropDown.html DropDown]
+
+=== Standard Parameters ===
+
+The following table describes all standard parameters.
+
+{| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width:100%"
+|- valign="top" style="background-color: #ddd; font-weight:bold"
+| Name
+| Datatype
+| Default
+| Description
+|- valign="top"
+| displayItems
+| integer
+| 4
+| Defines the number of Items the DropDown will show without scrolling. This should be greater than 1 because the Scrollbar handles are currently too big to be displayed correctly for displayItems = 1 :)
+|}
+
+=== EventBus Notification ===
+
+The DropDown supports EventBus notification for any action that changes the selection. In that case a DropDownSelectionChangedEvent is published using the id of the DropDown as the Topic for the Event.
+
+[http://nifty-gui.sourceforge.net/projects/1.3/nifty-default-controls/apidocs/de/lessvoid/nifty/controls/DropDownSelectionChangedEvent.html DropDownSelectionChangedEvent]
+
+=== Java Builder Example ===
+```java
+// Using the builder pattern
+control(new DropDownBuilder("dropDown") {{
+  width("*");
+}});
+```
+
+=== XML Example ===
+
+```xml
+<!-- simple default dropdown. please note: event notification requires an id -->
+<control id="dropDown2" name="dropDown" />
+```
+
+[[Nifty Controls|Back to Nifty Standard Controls (Nifty 1.3)]]

@@ -1,0 +1,94 @@
+==TreeBox Control==
+
+[[File:standard-controls-treebox.png]]
+
+===Description===
+The TreeBox control gives you the ability to build and display tree structures. You can collapse and expand the nodes of your tree structure. Also, when you select an item in the tree structure, an event is generated which you can use to determine which item was selected.
+
+===Java API===
+The TreeBox Java API is used to setup the tree structure. This tree structure is achieved through the TreeItem class. 
+
+====TreeItem====
+The TreeItem class is used to setup the tree structure. To achieve this the TreeItem itself contains a list of TreeItems. Each TreeItem has multiple constructors:
+{| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width:100%"
+|- valign="top" style="background-color: #ddd; font-weight:bold"
+| Constructor
+| Description
+|- valign="top"
+| TreeItem()
+| This constructor sets up the root of the tree. This is the first constructor used
+|- valign="top"
+| TreeItem(TreeItem<T> parentItem, T value, String displayCaption, NiftyImage displayIcon)
+| This constructor sets up a leaf. A leaf is nothing more then a tree node with just one icon and is collapsed by default
+|- valign="top"
+| TreeItem(TreeItem<T> parentItem, T value, String displayCaption, NiftyImage displayIcon, boolean expanded)
+| This constructor sets up a node. In this case a node with the same icon for both the collapsed and the expanded state.
+|- valign="top"
+| TreeItem(TreeItem<T> parentItem, T value, String displayCaption, NiftyImage displayIconCollapsed, NiftyImage displayIconExpanded)
+| This constructor sets up a node. In this case a node with a separate icon for the collapsed and the expanded state. The default state is collapsed.
+|- valign="top"
+| TreeItem(TreeItem<T> parentItem, T value, String displayCaption, NiftyImage displayIconCollapsed, NiftyImage displayIconExpanded, boolean expanded)
+| This constructor sets up a node. In this case a node with a separate icon for the collapsed and the expanded state.
+|}
+
+Aside from the constructor, the TreeItem has a few other methods, most importantly the method used to setup the children in case of a node. This can be done in two ways:
+
+* void addTreeItems(List<TreeItem<T>> items): This adds all the child items at once.
+* void addTreeItem(TreeItem<T> item): This adds the child items one at a time.
+
+===Standard Parameters===
+
+Currently there are no standard parameters aside from the default ones.
+
+===Event Bus Notification===
+
+The TreeItemSelectedEvent is published on the EventBus when a treebox item is selected.
+
+===Java Builder Example===
+
+The following code sets up the TreeBox.
+
+```java
+control(new ControlBuilder(DialogPanelControlDefinition.NAME) {{
+   control(new TreeBoxBuilder("tree-box") {{ }});
+}});
+```
+
+Aside from setting up the TreeBox, a tree structure needs to be setup and put into the TreeBox.
+
+
+```java
+   NiftyImage folder = nifty.createImage("defaultcontrols/treebox/folder.png", true);
+   NiftyImage folderOpen = nifty.createImage("defaultcontrols/treebox/folder-open.png", true);
+   NiftyImage item = nifty.createImage("defaultcontrols/treebox/folder.png", true);
+        
+   TreeItem<String> treeRoot = new TreeItem<String>();
+   TreeItem<String> branch1 = new TreeItem<String>(treeRoot, "branch 1", "branche 1", folder, folderOpen, true);
+   TreeItem<String> branch11 = new TreeItem<String>(treeRoot, "branch 1 1", "branche 1 1", item);
+   TreeItem<String> branch12 = new TreeItem<String>(treeRoot, "branch 1 2", "branche 1 2", item);
+   branch1.addTreeItem(branch11);
+   branch1.addTreeItem(branch12);
+   TreeItem<String> branch2 = new TreeItem<String>(treeRoot, "branch 2", "branche 2", folder, folderOpen, true);
+   TreeItem<String> branch21 = new TreeItem<String>(treeRoot, "branch 2 1", "branche 2 1", folder, folderOpen, true);
+   TreeItem<String> branch211 = new TreeItem<String>(treeRoot, "branch 2 1 1", "branche 2 1 1", item);
+   branch2.addTreeItem(branch21);
+   branch21.addTreeItem(branch211);
+   treeRoot.addTreeItem(branch1);
+   treeRoot.addTreeItem(branch2);
+
+   screen.findNiftyControl("tree-box", TreeBox.class).setTree(treeRoot);
+```
+
+===XML Example===
+
+This piece of XML creates a treebox in your GUI. It does not however setup the tree structure, this can ony be done from Java as shown above.
+```xml
+<control id="researchTree" name="nifty-tree-box" />
+```
+
+===Complete Examples===
+
+Complete examples can be found in the new nifty-default-controls-example (using JavaBuilder only).
+
+
+[[Nifty Controls|Back to Nifty Standard Controls (Nifty 1.3)]]

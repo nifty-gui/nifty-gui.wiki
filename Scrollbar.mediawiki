@@ -1,0 +1,76 @@
+== Scrollbar ==
+
+[[/images/Standard-controls-scrollbar.png]]
+
+=== Description ===
+
+The Scrollbar control can be used to scroll around :) It exists as two different controls: "verticalScrollbar" creates a vertical scrollbar and "horizontalScrollbar" a horizontal one. Scrollbar creation is dynamically possible from Java with the ScrollbarBuilder class as well as from XML using Niftys Standard <control> Tag.
+
+The Scrollbar represents a window that is being scrolled around a possible larger area. The relation of the maximum value that the scrollbar can display and the area that is currently visible determines how large the scrollbar handle is rendered. Both of those values can be represented in your own coordinate space. So when you want to scroll around an area from 1.0 ... 10000.0 this is supported as well as an area from 0.0 ... 1.0f.
+
+=== Java API ===
+
+[http://nifty-gui.sourceforge.net/projects/1.3/nifty-default-controls/apidocs/de/lessvoid/nifty/controls/Scrollbar.html Scrollbar]
+
+=== Standard Parameters ===
+
+The following table describes all Scrollbar parameters.
+
+{| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width: 100%"
+|- valign="top" style="background-color: #ddd; font-weight:bold"
+| Name
+| Datatype
+| Default
+| Description
+|- valign="top"
+| worldMax
+| Float
+| 100.0
+| The maximum value that the scrollbar value can be set to. Please note that the actual effective value that can be reached depends on the worldPageSize and how many pages the scrollbar needs to display. Both values influence the size of the scrollbar handle.
+|- valign="top"
+| worldPageSize
+| Float
+| 100.0
+| The worldPageSize value determines how big a single page (or page) is in world space. This value should be lower or equal than the worldMax value. This represents the "window" in world space that you scroll around with with the scrollbar. The combination of worldMax and worldPageSize value determine how large the scrollbar handle is rendered.
+|- valign="top"
+| initial
+| Float
+| 0.0
+| The initial value that the scrollbar should start with.
+|- valign="top"
+| buttonStepSize
+| Float
+| 1.0
+| Determines how far a click on the up/down or left/right button changes the value of the scrollbar.
+|- valign="top"
+| pageStepSize
+| Float
+| 25.0
+| Determines how far a click on the scrollbar area below the handle should move the value of the scrollbar.
+|}
+
+=== EventBus Notification ===
+
+The Scrollbar supports EventBus notification for any action that changes the Scrollbar position. When the position has been changed a ScrollbarChangedEvent is send containing the new scrollbar value.
+
+[http://nifty-gui.sourceforge.net/projects/1.3/nifty-default-controls/apidocs/de/lessvoid/nifty/controls/ScrollbarChangedEvent.html ScrollbarChangedEvent]
+
+=== Java Builder Example ===
+```java
+// Using the builder pattern
+control(new ScrollbarBuilder("verticalScrollbarId", true)); // true creates a vertical scrollbar
+control(new ScrollbarBuilder("horizontalScrollbarId", false)); // false creates a horizontal scrollbar
+
+```
+
+=== XML Example ===
+```xml
+<!-- simple vertical scrollbar. please note: event notification requires an id -->
+<control name="verticalScrollbar" />
+
+<!-- and a horizontal scrollbar with changed configuration values -->
+<control name="horizontalScrollbar" worldMax="1000.0" worldPageSize="100.0" initial="10.0" buttonStepSize="10.0" pageStepSize="100.0" />
+```
+
+
+[[Nifty Controls|Back to Nifty Standard Controls (Nifty 1.3)]]

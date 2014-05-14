@@ -1,1 +1,0 @@
-Welcome ta tha nifty-gui wiki!

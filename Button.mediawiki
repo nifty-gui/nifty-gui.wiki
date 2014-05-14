@@ -1,0 +1,49 @@
+== Button ==
+
+[[/images/Standard-controls-button.png]]
+
+=== Description ===
+
+The Button control displays a simple Button which can be clicked by the user. Button creation is dynamically possible from Java with the ButtonBuilder class as well as from XML using Niftys Standard <control> Tag.
+
+=== Java API ===
+
+[http://nifty-gui.sourceforge.net/projects/1.3/nifty-default-controls/apidocs/de/lessvoid/nifty/controls/Button.html Button]
+
+=== Standard Parameters ===
+
+The following table describes all Button parameters.
+
+{| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width: 100%"
+|- valign="top" style="background-color: #ddd; font-weight:bold"
+| Name
+| Datatype
+| Default
+| Description
+|- valign="top"
+| label
+| String
+| ""
+| The button label text.
+|}
+
+=== EventBus Notification ===
+
+The Button supports EventBus notification for any action that activates the Button (Mouse click or Keyboard Activation). In that case a ButtonClickedEvent is published using the id of the Button as the Topic for the Event. Please Note that the ButtonClickedEvent is just an empty class. If you receive it then the button has been activated.
+
+[http://nifty-gui.sourceforge.net/projects/1.3/nifty-default-controls/apidocs/de/lessvoid/nifty/controls/ButtonClickedEvent.html ButtonClickedEvent]
+
+=== Java Builder Example ===
+```java
+// Using the builder pattern
+control(new ButtonBuilder("appendButton", "Append"));
+```
+
+=== XML Example ===
+```xml
+<!-- simple button. please note: event notification requires an id -->
+<control id="appendButton" name="button" label="Append" />
+```
+
+
+[[Nifty Controls |Back to Nifty Standard Controls (Nifty 1.3)]]
