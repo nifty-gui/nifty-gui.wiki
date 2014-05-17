@@ -1,9 +1,3 @@
-== Style Note ==
-
-Nifty differs between the actual logic of the standard controls (stored in nifty-default-controls-<version>.jar) and the visual representation of the controls (stored for instance in nifty-style-black-<version>.jar). This way you could use the same version of the nifty-default-controls-<version>.jar and simply change the style jar to create or use a completly different look of the controls. '''You'll just need to make sure to use the same version for both the nifty-default-controls-<version>.jar and the nifty-style-black-<version>.jar to make sure they match.'''
-
-This page describes the new standard controls 1.3 API and it is using the default style (nifty-style-black-<version>.jar) for all screenshots.
-
 == Standard Controls Overview ==
 
 {| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width: 100%"
