@@ -118,7 +118,7 @@ Besides these real controls the default style file (nifty-style-black-<version>.
 
 The new Nifty 1.3 Standard Controls API is slightly different.
 
-All Nifty 1.3 standard controls implement the new [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/controls/NiftyControl.html NiftyControl Interface].
+All Nifty 1.3 standard controls implement the new [https://github.com/void256/nifty-gui/tree/1.3/nifty/apidocs/de/lessvoid/nifty/controls/NiftyControl.html NiftyControl Interface].
 
 Each of the new Standard Controls provides an Interface specific to the particular control. This Interface can be retrieved with a new method on the Screen:
 
@@ -182,18 +182,18 @@ public void onAllCheckBoxChanged(final String id, final CheckBoxStateChangedEven
 } 
 ```
 
-Using the [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEventSubscriber.html @NiftyEventSubscriber] annotation is directly and automatically supported in all [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/screen/ScreenController.html ScreenController] and [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/controls/Controller.html Controller] implementation. This means all you need to do to add an Eventlistener in such classes is to annotate a method with the NiftyEventSubscriber annotations and that's all. Nifty will automatically subscribe/unsubscribe all matching methods for you.
+Using the [https://github.com/void256/nifty-gui/tree/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEventSubscriber.html @NiftyEventSubscriber] annotation is directly and automatically supported in all [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/screen/ScreenController.html ScreenController] and [https://github.com/void256/nifty-gui/tree/1.3/nifty/apidocs/de/lessvoid/nifty/controls/Controller.html Controller] implementation. This means all you need to do to add an Eventlistener in such classes is to annotate a method with the NiftyEventSubscriber annotations and that's all. Nifty will automatically subscribe/unsubscribe all matching methods for you.
 
-On the other hand it is possible to use the  [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEventSubscriber.html @NiftyEventSubscriber] annotations on any method in any object. There is just one additional step involved. You'll need to call the static method [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEventAnnotationProcessor.html#process%28java.lang.Object%29 NiftyEventAnnotationProcessor.process()] with your Object as the parameter. Nifty will scan the given Object for all [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEventSubscriber.html @NiftyEventSubscriber] annotations and subscribe them with the EventBus. If you don't need the event handler anymore you should call [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEventAnnotationProcessor.html#unprocess%28java.lang.Object%29 NiftyEventAnnotationProcessor.unprocess()] to unsubscribe all methods again.
+On the other hand it is possible to use the  [https://github.com/void256/nifty-gui/tree/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEventSubscriber.html @NiftyEventSubscriber] annotations on any method in any object. There is just one additional step involved. You'll need to call the static method [https://github.com/void256/nifty-gui/tree/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEventAnnotationProcessor.html#process%28java.lang.Object%29 NiftyEventAnnotationProcessor.process()] with your Object as the parameter. Nifty will scan the given Object for all [https://github.com/void256/nifty-gui/tree/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEventSubscriber.html @NiftyEventSubscriber] annotations and subscribe them with the EventBus. If you don't need the event handler anymore you should call [https://github.com/void256/nifty-gui/tree/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEventAnnotationProcessor.html#unprocess%28java.lang.Object%29 NiftyEventAnnotationProcessor.unprocess()] to unsubscribe all methods again.
 
-There is yet another method to subscribe/unsubscribe for Nifty events that is not using annotations. The method [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/Nifty.html#subscribe%28de.lessvoid.nifty.screen.Screen,%20java.lang.String,%20java.lang.Class,%20S%29 nifty.subscribe()] can be used to directly subscribe a "org.bushe.swing.event.EventTopicSubscriber" implementation for a given Nifty-Id and the specific [http://nifty-gui.sourceforge.net/projects/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEvent.html NiftyEvent] implementation. There is a unsubscribe Method availabe to unsubscribe the EventTopicSubscriber there as well.
+There is yet another method to subscribe/unsubscribe for Nifty events that is not using annotations. The method [https://github.com/void256/nifty-gui/tree/1.3/nifty/apidocs/de/lessvoid/nifty/Nifty.html#subscribe%28de.lessvoid.nifty.screen.Screen,%20java.lang.String,%20java.lang.Class,%20S%29 nifty.subscribe()] can be used to directly subscribe a "org.bushe.swing.event.EventTopicSubscriber" implementation for a given Nifty-Id and the specific [https://github.com/void256/nifty-gui/tree/1.3/nifty/apidocs/de/lessvoid/nifty/NiftyEvent.html NiftyEvent] implementation. There is a unsubscribe Method availabe to unsubscribe the EventTopicSubscriber there as well.
 
 == Standard Control Example Project ==
 
 A complete example project that demonstrates the new Standard Controls and the EventBus mechanism is available online in SVN (nifty-default-controls-examples). You can directly access it with SVN:
 
-https://nifty-gui.svn.sourceforge.net/svnroot/nifty-gui/nifty-default-controls-examples/trunk 
+https://github.com/void256/nifty-gui/tree/1.3/nifty-default-controls-examples/trunk 
 
 or browse it online here:
 
-[http://nifty-gui.svn.sourceforge.net/viewvc/nifty-gui/nifty-default-controls-examples/trunk/ http://nifty-gui.svn.sourceforge.net/viewvc/nifty-gui/nifty-default-controls-examples/trunk/]
+[https://github.com/void256/nifty-gui/tree/1.3/nifty-default-controls-examples/trunk/ https://github.com/void256/nifty-gui/tree/1.3/nifty-default-controls-examples/trunk/]
