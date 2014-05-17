@@ -16,6 +16,6 @@ But how you apply Nifty. How you make it look is really up to you. Nifty can hel
 
 == Core elements ==
 
-The bare bones of Nifty are elements like ```image```, ```panel``` and ```text```. At the moment Nifty really consists of these elements. Everything else like input controls (Textfield-Controls, Buttons, Popups etc) are really just a combination of the basic elements.
+The bare bones of Nifty are elements like 'image', 'panel' and 'text'. At the moment Nifty really consists of these elements. Everything else like input controls (Textfield-Controls, Buttons, Popups etc) are really just a combination of the basic elements.
 
 By combining the basic elements you can create your own controls the same way as the build-in controls are being build.
