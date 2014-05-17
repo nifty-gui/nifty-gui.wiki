@@ -8,12 +8,6 @@ In short Nifty helps you to layout stuff, display it in a cool way and let you i
 
 Nifty does not restrict you to a set of pre-defined standard controls (although we have those too) but even better than the pre-defined controls is that you can build your own! Nifty wants to be a framework that does all the hard work for you but gives you as much creative freedom on the other hand.
 
-For instance a Text Inputfield with all the selection, cut'n'paste support and so on is not easy to do. Adding effects to make things fly around on the screen or fade in and out or in general make things look nifty :wink: is not easy to do too.
-
-Nifty wants to do all of that work for you.
-
-But how you apply Nifty. How you make it look is really up to you. Nifty can help you with building but the design choices are yours!
-
 == Core elements ==
 
 The bare bones of Nifty are elements like 'image', 'panel' and 'text'. At the moment Nifty really consists of these elements. Everything else like input controls (Textfield-Controls, Buttons, Popups etc) are really just a combination of the basic elements.
