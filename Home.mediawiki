@@ -6,7 +6,9 @@ Nifty GUI is a Java Library that supports the building of interactive user inter
 
 In short, Nifty helps you to layout stuff, display it in a cool way and let you interact with it.
 
-Nifty does not restrict you to a set of pre-defined standard controls (although we have those too) but even better than the pre-defined controls is that you can build your own! Nifty wants to be a framework that does all the hard work for you but gives you as much creative freedom on the other hand.
+Nifty does not restrict you to a set of pre-defined standard controls (although we have those too) but even better than the pre-defined controls is that you can build your own!
+
+Nifty wants to be a framework that does all the hard work for you but gives you as much creative freedom on the other hand.
 
 == Core elements ==
 
