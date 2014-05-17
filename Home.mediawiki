@@ -1,12 +1,10 @@
 Read this Page first to decide if Nifty really matches your requirements.
 
-== Nifty Summary ==
+== Summary ==
 
 Nifty GUI is a Java Library that supports the building of interactive user interfaces for games or similar applications. It utilizes LWJGL/JOGL/LibGDX/Slick2d for OpenGL rendering. The configuration of the GUI is stored in XML files or it can be defined from Java directly.
 
 In short Nifty helps you to layout stuff, display it in a cool way and let you interact with it.
-
-== Nifty ==
 
 Nifty does not restrict you to a set of pre-defined standard controls (although we have those too) but even better than the pre-defined controls is that you can build your own! Nifty wants to be a framework that does all the hard work for you but gives you as much creative freedom on the other hand.
 
