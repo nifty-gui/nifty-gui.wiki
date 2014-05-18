@@ -1,6 +1,6 @@
 == Chat Control ==
 
-[[/images/Standard-controls-console.png]]
+[[/images/Standard-controls-chat.png]]
 
 === Description ===
 
