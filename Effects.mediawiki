@@ -182,7 +182,7 @@ This effect effect draws a rectangle border around the given element. You can co
     <onActive name="border" border="1px,5px,10px,20px" color="#ffff,#f00f,#0f0f,#00ff" timeType="infinite"/>
   </effect>
 </panel></pre>
-| [[/images/effect-border-example.png]]
+| [[/images/Effect-border-example.png]]
 |}
 
 == changeFont ==
@@ -426,7 +426,7 @@ This Example creates two small rectangles. The black one has the hide effect att
   <image id="logo" filename="intro-logo.png" align="center" valign="bottom" />
 </panel>
 </pre>
-| [[/images/effect-showhide.gif]]
+| [[/images/Effect-showhide.gif]]
 |}
 
 
@@ -560,7 +560,7 @@ This effect animates the size of the image it is attached to. The animation prog
   </effect>
 </image>
 </pre>
-| [[/images/effect-imagesize.gif]]
+| [[/images/Effect-imagesize.gif]]
 |}
 
 
@@ -590,7 +590,7 @@ This effect animates the size of the image it is attached to. The animation prog
     </onHover>
   </effect>
 </image></pre>
-|[[/images/effect-imagesize-hover.gif]]
+|[[/images/Effect-imagesize-hover.gif]]
 |}
 
 == imageSizePulsate ==
@@ -847,7 +847,7 @@ This Example creates two small rectangles. The black one has the hide effect att
   <image id="logo" filename="intro-logo.png" align="center" valign="bottom" />
 </panel>
 </pre>
-| [[/images/effect-showhide.gif]]
+| [[/images/Effect-showhide.gif]]
 |}
 
 
