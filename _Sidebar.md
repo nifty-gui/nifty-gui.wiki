@@ -1,6 +1,7 @@
 # Table of Contents
  * **[[Introduction | Home]]**
       * [[Getting Started]]
+      * [[Effects]]
       * [[Nifty Controls]]                                                         
 		* [[Button]]                                                                                                                 
 		* [[Chat-Control]]                                                                                                          
