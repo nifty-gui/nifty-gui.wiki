@@ -1,4 +1,4 @@
-Read this Page first to decide if Nifty really matches your requirements.
+Read this Page first to decide if Nifty really matches your requirements.If this wiki doesn't satisfy your thirst for knowledge about Nift-gui, then you should read the [http://sourceforge.net/projects/nifty-gui/files/nifty-gui/1.3.2/nifty-gui-the-manual-1.3.2.pdf/download Nifty-gui manual]   
 
 == Summary ==
 
