@@ -1,7 +1,10 @@
 # Table of Contents
  * **[[Introduction | Home]]**
+      * [[About Nifty GUI]]
       * [[Getting Started]]
       * [[Effects]]
+      * [[Build from Source]]
+      * [[Nifty Howto]]
       * [[Nifty Controls]]                                                         
 		* [[Button]]                                                                                                                 
 		* [[Chat-Control]]                                                                                                          
@@ -21,3 +24,4 @@
 		* [[TextField]]                                                                                                              
 		* [[TreeBox]]                                                                                                                
 		* [[Window]]
+      * [[Show cases]]
