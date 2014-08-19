@@ -3,6 +3,7 @@
       * [[About Nifty GUI]]
       * [[Getting Started]]
       * [[Effects]]
+      * [[Rendering]]
       * [[Build from Source]]
       * [[Nifty Howto]]
       * [[Nifty Controls]]                                                         
