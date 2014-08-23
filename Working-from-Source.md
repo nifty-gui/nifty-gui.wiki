@@ -1,6 +1,6 @@
 Nifty uses [git](http://git-scm.com/) + [GitHub](https://github.com/) for source code management and [Maven](http://maven.apache.org/) as the build system.
 
-### Tutorials
+### Prerequisites
 Please make sure you read & understand the following tutorials before continuing.
 
 - [Installing a Java Development Kit](http://www.wikihow.com/Install-the-Java-Software-Development-Kit)
