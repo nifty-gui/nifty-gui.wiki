@@ -2,25 +2,15 @@
 
 Nifty is using Maven as the buildsystem and git + GitHub for source code management. The first step to build Nifty is to download, install and get used to [Maven](http://maven.apache.org/) and [git](http://git-scm.com/documentation).
 
-###Get Source from GitHub
+###Getting the Source from GitHub
 
-You can find the repository here:
+Repository:
 
 https://github.com/void256/nifty-gui
 
-To build the main Nifty lib you'll only need to "svn co" the main "nifty" project but there are other interessting projects available.
+Download:
 
-#### Main Nifty Lib:
-`svn co https://nifty-gui.svn.sourceforge.net/svnroot/nifty-gui/nifty/trunk nifty`
-
-#### Nifty Examples:
-`svn co https://nifty-gui.svn.sourceforge.net/svnroot/nifty-gui/nifty-examples/trunk/ nifty-examples`
-
-#### Nifty Default Controls:
-`svn co https://nifty-gui.svn.sourceforge.net/svnroot/nifty-gui/nifty-default-controls/trunk/ nifty-default-controls`
-
-#### Nifty Style Black:
-`svn co https://nifty-gui.svn.sourceforge.net/svnroot/nifty-gui/nifty-style-black/trunk/ nifty-style-black`
+`git clone git@github.com:void256/nifty-gui.git`
 
 ##Build Nifty with Maven
 
