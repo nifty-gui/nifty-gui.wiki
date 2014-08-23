@@ -4,8 +4,8 @@ Nifty uses [git](http://git-scm.com/) + [GitHub](https://github.com/) for source
 Please make sure you read & understand the following tutorials before continuing.
 
 - [Installing a Java Development Kit](http://www.wikihow.com/Install-the-Java-Software-Development-Kit)
-- [Setting up Maven](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 - [Setting up git](https://help.github.com/articles/set-up-git)
+- [Setting up Maven](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 - [Creating a GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account)
 - [Authenticating with GitHub from git](https://help.github.com/articles/set-up-git#next-steps-authenticating-with-github-from-git) 
 - [Cloning a GitHub Repository: HTTPS vs SSH](https://help.github.com/articles/which-remote-url-should-i-use)
