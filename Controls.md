@@ -67,7 +67,7 @@ public class Element {
 
 The EventBus mechanism favors loose coupling between Nifty (as the creator of events) and your application (as the receiver of the events) using a publish/subscribe mechanism. Nifty publishes events to some “global” EventBus.  Your application subscribes to the events on the EventBus that it is interested in.
 
-What sounds not very different from the standard Listener pattern at first is in fact a great improvement. There is only a dependency to the EventBus and not between the actual objects that communicate. This helps to decouple the objects from one another. Nifty does not need to know who will receive the event in the end. It just creates the event and publishes it on the EventBus and everybody interested in it will be notified.  
+What sounds not very different from the standard Listener pattern at first is in fact a great improvement. There is only a dependency on the EventBus and not between the actual objects that communicate. This helps to decouple the objects from one another. Nifty does not need to know who will receive the event in the end. It just creates the event and publishes it on the EventBus and everybody interested in it will be notified.  
 
 Nifty uses the [EventBus Project](http://eventbus.org/) for this. The project is available as open source under the Apache License, Version 2.0. It’s only 80 KB in size, so it should not hurt the download/memory footprint of Nifty that much.
 
