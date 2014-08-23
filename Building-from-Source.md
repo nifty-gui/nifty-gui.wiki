@@ -12,7 +12,7 @@ To download the source code, run the following terminal command:
 
 ##Build Nifty with Maven
 
-1. `git clone git@github.com:void256/nifty-gui.git` 
+1. `git clone git@github.com:void256/nifty-gui.git`
 2. `cd nifty-gui` `mvn clean package`
 3. Well, that's it! :D You now should have a `nifty-<version>.jar` in the `nifty/target` directory.
 
