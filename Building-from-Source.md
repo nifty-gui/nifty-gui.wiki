@@ -5,7 +5,7 @@ Nifty is using Maven as the buildsystem and git + GitHub for source code managem
 1. `git clone git@github.com:void256/nifty-gui.git`
 2. `cd nifty-gui && mvn clean package`
 
-Maven will download all necessary dependencies automatically. The dependencies are either stored at the official Maven Repository or at the [Nifty Maven Repository](http://nifty-gui.sourceforge.net/nifty-maven-repo)
+Maven will download all necessary dependencies automatically from the official Maven Repository and the [Nifty Maven Repository](http://nifty-gui.sourceforge.net/nifty-maven-repo).
 
 ###Note:
 
