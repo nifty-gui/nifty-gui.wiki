@@ -13,7 +13,7 @@ Nifty is using Maven as the buildsystem and git + GitHub for source code managem
 
 `git clone git@github.com:void256/nifty-gui.git`
 
-# Compile
+# Build
 
 1. `cd nifty-gui`
 2. `mvn clean package`
