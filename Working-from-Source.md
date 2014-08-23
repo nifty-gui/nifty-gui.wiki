@@ -3,7 +3,7 @@ Nifty uses [git](http://git-scm.com/) + [GitHub](https://github.com/) for source
 ### Tutorials
 Please make sure you read & understand the following tutorials before continuing.
 
-- [Installing a Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+- [Installing a Java Development Kit](http://www.wikihow.com/Install-the-Java-Software-Development-Kit)
 - [Setting up Maven](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 - [Setting up git](https://help.github.com/articles/set-up-git)
 - [Creating a GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account)
