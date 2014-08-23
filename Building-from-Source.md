@@ -7,10 +7,4 @@ Nifty is using Maven as the buildsystem and git + GitHub for source code managem
 
 Maven will download all necessary dependencies automatically from either the [Maven Central Repository](http://search.maven.org/) or the [Nifty Maven Repository](http://nifty-gui.sourceforge.net/nifty-maven-repo/).
 
-###Note:
-
-This just builds the main nifty.jar. If you want to build other nifty-projects, for example the `nifty-default-controls` project which use nifty as one of their dependencies you should install nifty to your local maven repository with `mvn install`. This makes sure that the other projects find the latest version deployed.
-
-
-
-This was easy, wasn't it!? XD
+That was easy, wasn't it!? XD
