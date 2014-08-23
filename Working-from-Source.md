@@ -14,7 +14,7 @@ Please make sure you read & understand the following tutorials before continuing
 
 ### Download
 
-[HTTPS](https://help.github.com/articles/which-remote-url-should-i-use#cloning-with-https-recommended):
+[HTTPS (Recommended)](https://help.github.com/articles/which-remote-url-should-i-use#cloning-with-https-recommended):
 
 `git clone https://github.com/void256/nifty-gui.git`
 
