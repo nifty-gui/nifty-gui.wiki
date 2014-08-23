@@ -11,6 +11,7 @@ Please make sure you read & understand the following tutorials before continuing
 - [Cloning a GitHub Repository: HTTPS vs SSH](https://help.github.com/articles/which-remote-url-should-i-use)
 - [Forking a GitHub Repository](https://help.github.com/articles/fork-a-repo)
 - [Interacting on GitHub](https://help.github.com/articles/be-social)
+- [Submitting Pull Requests on GitHub](https://help.github.com/articles/using-pull-requests)
 
 ### Download
 
