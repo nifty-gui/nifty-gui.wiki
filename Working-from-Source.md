@@ -1,4 +1,4 @@
-Nifty is using Maven as the buildsystem and git + GitHub for source code management. The first step to build Nifty is to download, install and learn [Maven](http://maven.apache.org/) & [git](http://git-scm.com
+Nifty is using Maven as the build system and git + GitHub for source code management. The first step to build Nifty is to download, install and learn [Maven](http://maven.apache.org/) & [git](http://git-scm.com
 /documentation).
 
 - [Set up git](https://help.github.com/articles/set-up-git).
