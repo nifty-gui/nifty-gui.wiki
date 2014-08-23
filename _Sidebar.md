@@ -1,7 +1,7 @@
 # Table of Contents
   * [[About]]
   * [[Getting Started]]
-  * [[Building from Source]]
+  * [[Working from Source]]
   * [[Effects]]
   * [[Rendering]]
   * [[Controls]]
