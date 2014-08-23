@@ -25,3 +25,4 @@
     * [[Window]]
     * [[Show cases]]
   * [[Tips]]
+  * [[Building Nifty without Maven (Outdated)]]
