@@ -2,7 +2,6 @@
   * [[About]]
   * [[Getting Started]]
   * [[Building from Source]]
-  * [[Nifty Howto]]
   * [[Effects]]
   * [[Rendering]]
   * [[Controls]]
@@ -25,3 +24,4 @@
     * [[TreeBox]]
     * [[Window]]
     * [[Show cases]]
+  * [[Tips]]
