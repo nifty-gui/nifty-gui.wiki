@@ -6,7 +6,7 @@ GitHub Repository:
 
 https://github.com/void256/nifty-gui
 
-Download:
+To download the source code, run the following terminal command:
 
 `git clone git@github.com:void256/nifty-gui.git`
 
