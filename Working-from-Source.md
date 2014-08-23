@@ -28,4 +28,4 @@ Please make sure you read & understand the following tutorials before continuing
 2. `mvn clean package`
 
 
-Maven will download all necessary dependencies automatically from either the [Maven Central Repository](http://search.maven.org/) or the [Nifty Maven Repository](http://nifty-gui.sourceforge.net/nifty-maven-repo/).
+Maven will download all necessary dependencies automatically from either the [Maven Central Repository](http://search.maven.org/) or the [Nifty Maven Repository](http://nifty-gui.sourceforge.net/nifty-maven-repo/) during the build process.
