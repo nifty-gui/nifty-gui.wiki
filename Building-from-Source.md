@@ -6,7 +6,7 @@ Nifty is using Maven as the buildsystem and git + GitHub for source code managem
 
 You can find the whole Repository with all Nifty Projects here:
 
-https://nifty-gui.svn.sourceforge.net/svnroot/nifty-gui
+https://github.com/void256/nifty-gui
 
 To build the main Nifty lib you'll only need to "svn co" the main "nifty" project but there are other interessting projects available.
 
