@@ -3,6 +3,7 @@ Nifty is using Maven as the buildsystem and git + GitHub for source code managem
 
 - [Set up git](https://help.github.com/articles/set-up-git).
 - [Fork a repo](https://help.github.com/articles/fork-a-repo).
+- [Authenticating with GitHub from git](https://help.github.com/articles/set-up-git#next-steps-authenticating-with-github-from-git) 
 - [Cloning with HTTPS vs SSH](https://help.github.com/articles/which-remote-url-should-i-use)
 
 ### Download
