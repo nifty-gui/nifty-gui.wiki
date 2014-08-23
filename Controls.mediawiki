@@ -6,7 +6,7 @@
 | Example
 | Link to API Page
 |- valign="top"
-| [[Button]]
+| Button
 | [[/images/Standard-controls-button.png]]
 | [[Button]]
 |- valign="top"
