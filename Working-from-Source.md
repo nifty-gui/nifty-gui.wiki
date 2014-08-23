@@ -9,7 +9,6 @@ Please make sure you read & understand the following tutorials before continuing
 - [Authenticating with GitHub from git](https://help.github.com/articles/set-up-git#next-steps-authenticating-with-github-from-git) 
 - [Cloning a GitHub Repository: HTTPS vs SSH](https://help.github.com/articles/which-remote-url-should-i-use)
 - [Forking a GitHub Repository](https://help.github.com/articles/fork-a-repo)
-- [Creating a GitHub Repository](https://help.github.com/articles/create-a-repo)
 
 ### Download
 
