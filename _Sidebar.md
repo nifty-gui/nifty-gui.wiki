@@ -6,7 +6,7 @@
       * [[Rendering]]
       * [[Build from Source]]
       * [[Nifty Howto]]
-      * [[Nifty Controls]]                                                         
+      * [[Controls]]                                                         
 		* [[Button]]                                                                                                                 
 		* [[Chat-Control]]                                                                                                          
 		* [[CheckBox]]                                                                                                               
