@@ -1,6 +1,6 @@
 ##Building Nifty from Source
 
-Nifty is using Maven as the buildsystem and SVN for source code management. The first step to build Nifty is to download, install and get used to [Maven](http://maven.apache.org/) and [SVN](http://web.archive.org/web/20111021064052/http://subversion.tigris.org/).
+Nifty is using Maven as the buildsystem and git + GitHub for source code management. The first step to build Nifty is to download, install and get used to [Maven](http://maven.apache.org/) and [git](http://git-scm.com/documentation).
 
 ###Get Source from SVN
 
