@@ -1,4 +1,4 @@
-Warning: This page is extremely outdated and may or may not work anymore. Use at your own risk!
+'''Warning: This page is extremely outdated and may or may not work anymore. Use at your own risk!'''
 
 = Build Nifty 1.3 without Maven from the downloadable jars =
 
