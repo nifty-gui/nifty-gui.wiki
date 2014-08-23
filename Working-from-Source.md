@@ -7,11 +7,11 @@ Nifty is using Maven as the buildsystem and git + GitHub for source code managem
 
 ### Download
 
-via [HTTPS](https://help.github.com/articles/which-remote-url-should-i-use#cloning-with-https-recommended):
+[HTTPS](https://help.github.com/articles/which-remote-url-should-i-use#cloning-with-https-recommended):
 
 `git clone https://github.com/void256/nifty-gui.git`
 
-via [SSH](https://help.github.com/articles/which-remote-url-should-i-use#cloning-with-ssh):
+[SSH](https://help.github.com/articles/which-remote-url-should-i-use#cloning-with-ssh):
 
 `git clone git@github.com:void256/nifty-gui.git`
 
