@@ -2,7 +2,7 @@ Nifty is using Maven as the buildsystem and git + GitHub for source code managem
 
 ###Getting the Source from GitHub
 
-GitHub Repository:
+Repository:
 
 https://github.com/void256/nifty-gui
 
