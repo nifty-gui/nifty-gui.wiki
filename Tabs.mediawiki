@@ -91,7 +91,7 @@ tabs.addTab(tab1);
 
 ===XML Example===
 ```xml
-// create a tabs control
+<!--create a tabs control-->
 <control id="edit_tabs" name="tabGroup" buttonWidth="50%" buttonHeight="50px">
     <control id="tab_1" name="tab" caption="tab 1">
         <!--content of tab_1-->
