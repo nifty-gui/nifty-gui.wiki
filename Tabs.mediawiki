@@ -90,14 +90,19 @@ tabs.addTab(tab1);
 ```
 
 ===XML Example===
-```java
+```xml
 // create a tabs control
-<control id="edit_tabs" name="nifty-tabs" buttonWidth="50%" buttonHeight="50px">
-<control id="tab_1" name="nifty-tab" caption="tab 1"/>
+<control id="edit_tabs" name="tabGroup" buttonWidth="50%" buttonHeight="50px">
+    <control id="tab_1" name="tab" caption="tab 1">
+        <!--content of tab_1-->
+    </control>
+    <control id="tab_2" name="tab" caption="tab 2">
+        <!--content of tab_2-->
+    </control>
 </control>
 ```
 
-In this example you can see the two different controls, tabs-control and tab-control. Both are container controls, on inside the other. Here, the tabs control contains two tab controls, tab_1 and tab_2. Inside the tabs is the actual content of the tabs, tab_2_content and tab_2_content. These are the tabs which are displayed on the screen when the related tab button is clicked.
+In this example you can see the two different controls, tabGroup and tab. Both are container controls, one inside the other. Here, the tabGroup control contains two tab controls, tab_1 and tab_2. Inside the tabs is the actual content of the tabs. This is displayed when the related tab is clicked.
 
 ===Complete Examples===
 
