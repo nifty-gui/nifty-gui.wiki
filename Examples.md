@@ -10,7 +10,7 @@
 
 ### LibGDX
 
-**(Note: This jar is not yet included in the nifty-1.4.0-complete.zip download. See issue [#276](https://github.com/void256/nifty-gui/issues/276.).)**
+**(Note: This jar is not yet included in the nifty-1.4.0-complete.zip download. See issue [#276](https://github.com/void256/nifty-gui/issues/276).)**
 
 - **File System:**
   - Double click ```nifty-examples-libgdx-desktop-1.4.1-SNAPSHOT-jar-with-dependencies.jar```
