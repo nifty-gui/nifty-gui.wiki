@@ -1,6 +1,6 @@
 # Running The Nifty Examples
 
-# A. From the Jars (File System or Command Line)
+## A. From the Jars (File System or Command Line)
 
 **Prerequisites:**
 
@@ -12,29 +12,37 @@
 
 **(Note: This jar is not yet included in the nifty-1.4.0-complete.zip download. See issue [#276](https://github.com/void256/nifty-gui/issues/276.).)**
 
-**File System:** Double click ```nifty-examples-libgdx-desktop-1.4.1-SNAPSHOT-jar-with-dependencies.jar```
+- **File System:**
+  - Double click ```nifty-examples-libgdx-desktop-1.4.1-SNAPSHOT-jar-with-dependencies.jar```
 
-**Command Line:** ```java -jar nifty-examples-libgdx-desktop-1.4.1-SNAPSHOT-jar-with-dependencies.jar```
+- **Command Line:**
+  - ```java -jar nifty-examples-libgdx-desktop-1.4.1-SNAPSHOT-jar-with-dependencies.jar```
 
 ### Jogl
 
-**File System:** Not yet possible
+- **File System:**
+  - Not yet possible
 
-**Command Line:** Not yet possible
+- **Command Line:**
+  - Not yet possible
 
 ### Lwjgl
 
-**File System:** Not yet possible
+- **File System:**
+  - Not yet possible
 
-**Command Line:** Not yet possible
+- **Command Line:**
+  - Not yet possible
 
 ### Slick
 
-**File System:** Not yet possible
+- **File System:**
+  - Not yet possible
 
-**Command Line:** Not yet possible
+- **Command Line:**
+  - Not yet possible
 
-# B. From Source (Command Line Only)
+## B. From Source (Command Line Only)
 
 **Prerequisites:**
 
@@ -45,49 +53,49 @@
 
 ### LibGDX
 
-**1.**```cd nifty-examples-libgdx```
+- **1.**```cd nifty-examples-libgdx```
 
-**2.**```java -jar desktop/target/nifty-examples-libgdx-desktop-1.4.1-SNAPSHOT-jar-with-dependencies.jar```
+- **2.**```java -jar desktop/target/nifty-examples-libgdx-desktop-1.4.1-SNAPSHOT-jar-with-dependencies.jar```
 
 ### Jogl
 
-**1.**```cd nifty-examples-jogl```
+- **1.**```cd nifty-examples-jogl```
 
-**2.**```mvn exec:java -Dexec.mainClass=de.lessvoid.nifty.examples.jogl.all.AllDemoMain```
+- **2.**```mvn exec:java -Dexec.mainClass=de.lessvoid.nifty.examples.jogl.all.AllDemoMain```
 
 ### Lwjgl
 
-**1.**```cd nifty-examples```
+- **1.**```cd nifty-examples```
 
 -
 
 **Windows**
 
-**2.**```set MAVEN_OPTS="-Djava.library.path=target/natives"```
+- **2.**```set MAVEN_OPTS="-Djava.library.path=target/natives"```
 
 **OS X & Linux**
 
-**2.**```export MAVEN_OPTS="-Djava.library.path=target/natives"```
+- **2.**```export MAVEN_OPTS="-Djava.library.path=target/natives"```
 
 -
 
-**3.**```mvn exec:java -Dexec.mainClass=de.lessvoid.nifty.examples.all.AllExamplesMain```
+- **3.**```mvn exec:java -Dexec.mainClass=de.lessvoid.nifty.examples.all.AllExamplesMain```
 
 
 ### Slick
 
-**1.**```cd nifty-examples-slick2d```
+- **1.**```cd nifty-examples-slick2d```
 
 -
 
 **Windows**
 
-**2.**```set MAVEN_OPTS="-Djava.library.path=target/natives"```
+- **2.**```set MAVEN_OPTS="-Djava.library.path=target/natives"```
 
 **OS X & Linux**
 
-**2.**```export MAVEN_OPTS="-Djava.library.path=target/natives"```
+- **2.**```export MAVEN_OPTS="-Djava.library.path=target/natives"```
 
 -
 
-**3.**```mvn exec:java -Dexec.mainClass=de.lessvoid.nifty.examples.slick2d.all.AllDemoMain```
+- **3.**```mvn exec:java -Dexec.mainClass=de.lessvoid.nifty.examples.slick2d.all.AllDemoMain```
