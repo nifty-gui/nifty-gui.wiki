@@ -23,7 +23,7 @@
     * [[TextField]]
     * [[TreeBox]]
     * [[Window]]
-    * [[Show cases]]
   * [[Examples]]
   * [[Tips]]
   * [[Building Nifty without Maven (Outdated)]]
+  * [[Show cases]]
