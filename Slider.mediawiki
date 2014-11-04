@@ -69,4 +69,4 @@ control(new SliderBuilder("sliderA", false)); // creates a horizontal slider
 ```
 
 
-[[Nifty Controls |Back to Nifty Standard Controls (Nifty 1.3)]]
+[https://github.com/void256/nifty-gui/wiki/Controls Back to Nifty Standard Controls (Nifty 1.3)]
