@@ -4,7 +4,7 @@
 
 === Description ===
 
-The ListBox control displays multiple items (usually Text but this can be changed) and allows the selection of a single, multiple or none of the items. The selection can be retrieved from Java and items can be added and removed. The amout of lines the ListBox displays can be configured. Additionally it supports the display of horizontal and/or vertical scrollbars. This is necessary if the ListBox contains more items than being display.
+The ListBox control displays multiple items (usually Text but this can be changed) and allows the selection of a single, multiple or none of the items. The selection can be retrieved from Java and items can be added and removed. The amount of lines the ListBox displays can be configured. Additionally it supports the display of horizontal and/or vertical scrollbars. This is necessary if the ListBox contains more items than being display.
 
 ListBox creation is dynamically possible from Java with the ListBoxBuilder class as well as from XML using Niftys Standard <control> Tag. Please note that you can't populate the ListBox from XML anymore. Adding items must be done from Java.
 
