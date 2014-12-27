@@ -1,3 +1,5 @@
+# Nifty 2.x CSS
+
 The steps necessary to introduce a CSS Style property to a Java class requires the following steps:
 
 * There has to be a setter or a getter method available for the property conforming to the JavaBeans spec, e.g. a simple method like getStuff() and setStuff(). Nifty requires a getter only (for a read-only property) or a setter only (for a write-only property) or both, a getter and a setter for a regular property that can be read an writtenm.
