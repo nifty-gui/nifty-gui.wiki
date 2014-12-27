@@ -1,1 +1,3 @@
 Nifty 2.0 work in progress documentation page ...
+
+[[Nifty CSS|nifty-2.x-css]]
