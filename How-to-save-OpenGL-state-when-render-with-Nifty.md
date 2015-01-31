@@ -15,6 +15,24 @@ nifty.update();
 glPushMatrix();
 glPushAttrib(GL_ALL_ATTRIB_BITS);
 
+// set up GL state for Nifty rendering
+GL11.glMatrixMode(GL11.GL_PROJECTION);
+GL11.glLoadIdentity();
+GL11.glOrtho(0, viewportWidth, viewportHeight, 0, -9999, 9999);
+
+GL11.glMatrixMode(GL11.GL_MODELVIEW);
+GL11.glLoadIdentity();
+
+GL11.glDisable(GL11.GL_DEPTH_TEST);
+glEnable(GL11.GL_BLEND);
+GL11.glDisable(GL11.GL_CULL_FACE);
+
+glEnable(GL11.GL_ALPHA_TEST);
+GL11.glAlphaFunc(GL11.GL_NOTEQUAL, 0);
+
+GL11.glDisable(GL11.GL_LIGHTING);
+glEnable(GL11.GL_TEXTURE_2D);
+
 // render Nifty (this will change OpenGL state)
 nifty.render(false);
 
