@@ -329,6 +329,11 @@ Hint: Using the same color as start- and endColor with different alpha values ca
 | boolean ("true" or "false")
 | true
 | cycle the sinus pulsator and start over (when true) or if the value will go straigt to 1.0 after half of the period
+|- valign='top'
+| reverse(only for pulsateType="sin" supported, otherwise reverse is always false)
+| boolean ("true" or "false")
+| false
+| if true, start from the endColor instead of the startColor
 |}
 
 
@@ -515,11 +520,40 @@ Class: de.lessvoid.nifty.effects.impl.ImageOverlayPulsate
 
 '''Description'''
 
-TODO
+This effect smoothly fades an image overlay in and out. You can control the length, whether or not it cycles, the period of the cycle. Useful if you have an ImageOverlay effect that you want to fade in or out.
 
 '''Parameter'''
 
-TODO
+Note: in addition to parameters listed below, takes all parameters a standard image element would take, including the required "filename" parameter.
+
+{| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width: 90%"
+|- valign="top" style="background-color: #ddd; font-weight:bold"
+| Name
+| Datatype
+| Default
+| Description
+|- valign='top'
+| pulsateType
+| String ("sin" or "rectangle")
+| sin
+|- valign='top'
+| period
+| ms
+| 1000
+| time taken to complete 1 cycle
+|- valign='top'
+| cycle (only for pulsateType="sin" supported, for "rectangle" cycle is always true)
+| boolean ("true" or "false")
+| true
+| cycle the sinus pulsator and start over (when true) or if the value will go straight to 1.0 after half of the period
+|- valign='top'
+| reverse(only for pulsateType="sin" supported, otherwise reverse is always false)
+| boolean ("true" or "false")
+| false
+| if true, start with the image overlay visible instead of invisible.
+|}
+
+
 
 
 == imageSize ==
