@@ -4,15 +4,15 @@
 
 ===Description===
 
-The tabs control does just what it implies. It makes it possible for you to have tabbed panels in your Nifty interface. To do this, there are two controls, the tabs-control and the tab-control.
+The tabs control does just what it implies. It makes it possible for you to have tabbed panels in your Nifty interface. To do this, there are two controls, the TabGroupControl and the TabControl.
 
-====Tabs-control====
+====TabGroupControl====
 
-This is the main container control. To create a tabbed view, you need to add one or more tab-controls tot his tabs-control. The tabs-control consists of two parts, the buttons and the content. In the button area of the tabs-control the buttons are created which enable switching between the different tabs. The content area is where the actual tab is displayed.
+This is the main container control. To create a tabbed view, you need to add one or more TabControls to this TabGroupControl. The TabGroupControl consists of two parts, the buttons and the content. In the button area of the TabGroupControl the buttons are created which enable switching between the different tabs. The content area is where the actual tab is displayed.
 
-====Tab-control====
+====TabControl====
 
-The tab-control is where you define the actual tab content area. This is another container control. This means you can add the content you want to display on the tab inside this control. The tab-control has one mandatory attribute, aside from the normal control attributes. This is the caption. This caption is used on the button in the button area of the tabs-control.
+The TabControl is where you define the actual tab content area. This is another container control. This means you can add the content you want to display on the tab inside this control. The TabControl has one mandatory attribute, aside from the normal control attributes. This is the caption. This caption is used on the button in the button area of the TabGroupControl.
 
 ===Java API===
 
@@ -22,7 +22,7 @@ The Tabs Java API is used to:
 * set a tab as active tab.
 
 ===Standard Parameters===
-The following tables describe all of the parameters that you can apply to the overal tab control when it is being created.
+The following tables describe all of the parameters that you can apply to the overall TabGroupControl when it is being created.
 
 {| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width:100%"
 |- valign="top" style="background-color: #ddd; font-weight:bold"
@@ -43,7 +43,7 @@ The following tables describe all of the parameters that you can apply to the ov
 |}
 
 
-The following tables describe all of the parameters that you can apply to the individual tab control when they are being created.
+The following tables describe all of the parameters that you can apply to the individual TabControl when they are being created.
 
 {| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width:100%"
 |- valign="top" style="background-color: #ddd; font-weight:bold"
@@ -64,17 +64,17 @@ The TabSelectedEvent is published on the EventBus when a different tab is select
 
 ===Java Builder Example===
 
-To build a nifty tab through the builders two things need to be done. First the tabs-control needs to be built, then the tab-controls need to be added to the tabs-control.
+To build a nifty tab through the builders two things need to be done. First the TabGroupControl needs to be built, then the TabControls need to be added to the TabGroupControl.
 
-==== tabs-control ====
+==== TabGroupControl ====
 
 ```java
 control(new ControlBuilder(DialogPanelControlDefinition.NAME) {{
-   control(new TabsBuilder("tabs") {{ }});
+   control(new TabGroupBuilder("tabs") {{ }});
 }});
 ```
 
-==== tab-control ====
+==== TabControl ====
 
 Here we build a tab with the caption "Tab 1" and the id tab_1. Inside the tab we create a panel with a label displaying the text "Tab 1".
 
@@ -85,13 +85,13 @@ Element tab1 = new TabBuilder("tab_1", "Tab 1") {{
             control(builders.createLabel("Tab 1")); 
         }});
     }}.build(nifty, screen, this.tabs.getElement());
-// here we add the newly created tab to the main tabs-control.
+// here we add the newly created tab to the main TabGroupControl.
 tabs.addTab(tab1);
 ```
 
 ===XML Example===
 ```xml
-<!--create a tabs control-->
+<!--create a TabGroupControl-->
 <control id="edit_tabs" name="tabGroup" buttonWidth="50%" buttonHeight="50px">
     <control id="tab_1" name="tab" caption="tab 1">
         <!--content of tab_1-->
