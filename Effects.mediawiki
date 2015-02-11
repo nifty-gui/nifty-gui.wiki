@@ -277,7 +277,7 @@ If the width parameter is not set the colorBar is drawn exactly the size of the 
 |- valign="top"
 | color
 | Color
-| #ffffffff
+| "#ffffffff"
 | color to draw color bar in
 |- valign="top"
 | width
@@ -308,12 +308,12 @@ Hint: Using the same color as start- and endColor with different alpha values ca
 |- valign="top"
 | startColor
 | Color
-| #00000000
+| "#00000000"
 | startColor to animate from
 |- valign="top"
 | endColor
 | Color
-| #ffffffff
+| "#ffffffff"
 | endColor to animate to
 |- valign='top'
 | pulsateType
@@ -507,11 +507,61 @@ Class: de.lessvoid.nifty.effects.impl.ImageOverlay
 
 '''Description'''
 
-TODO
+Simply renders the image given by the "filename" parameter over the element. The image is positioned such that its top left corner coincides with the element's top left corner, and resized to match the size of the element. Several of the parameters can alter this behavior.
+
+It is often necessary to set either (or both) the "post" or "overlay" parameters to render this effect over other effects.
 
 '''Parameter'''
 
-TODO
+In addition to the parameters listed below, the imageMode parameter is also supported and works as outlined in the nifty manual.
+
+{| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width: 90%"
+|- valign="top" style="background-color: #ddd; font-weight:bold"
+| Name
+| Datatype
+| Default
+| Description
+|- valign='top'
+| filename (required)
+| String
+| N/A
+| The filename of the image to render.
+|- valign='top'
+| alpha
+| alpha value (either #f or #ff where 'f' is a hex value spanning from 0-f)
+| "#f"
+| How see through the image is, #0 or #00 is fully transparent, #f or #ff is fully opaque
+|- valign='top'
+| width
+| size ("##px" or "##%" where ## is a number)
+| parent element width
+| The width to resize the image to.
+|- valign='top'
+| height
+| size ("##px" or "##%" where ## is a number)
+| parent element height
+| The height to resize the image to.
+|- valign='top'
+| inset
+| size ("##px" or "##%" where ## is a number)
+| 0px
+| All edges of the are moved this many pixels inwards. This occurs after all other resizing.
+|- valign='top'
+| center
+| boolean ("true" or "false")
+| false
+| Whether to render the image such that its center coincides with the center of the parent element. Has no effect unless "width" and/or "height" are defined.
+|- valign='top'
+| hideIfNotEnoughSpace
+| boolean ("true" or "false")
+| false
+| If true, skips rendering the image if it extends outside the bounds of the parent element.
+|- valign='top'
+| activeBeforeStartDelay
+| boolean ("true" or "false")
+| false
+| ???
+|}
 
 
 == imageOverlayPulsate ==
@@ -524,7 +574,7 @@ This effect smoothly fades an image overlay in and out. You can control the leng
 
 '''Parameter'''
 
-Note: in addition to parameters listed below, takes all parameters a standard image element would take, including the required "filename" parameter.
+In addition to the parameters listed below, the imageMode parameter is also supported and works as outlined in the nifty manual.
 
 {| border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; border: 1px solid black; background-color: #eee; width: 90%"
 |- valign="top" style="background-color: #ddd; font-weight:bold"
@@ -532,6 +582,11 @@ Note: in addition to parameters listed below, takes all parameters a standard im
 | Datatype
 | Default
 | Description
+|- valign='top'
+| filename
+| String (required)
+| N/A
+| The filename of the image to render.
 |- valign='top'
 | pulsateType
 | String ("sin" or "rectangle")
