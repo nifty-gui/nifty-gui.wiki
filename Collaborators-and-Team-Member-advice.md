@@ -1,6 +1,6 @@
 # Collaborators and Team-Member advice
 
-## Apply pull requests without creating a merge commit
+## Apply pull requests without a merge commit
 
 When applying a pull request with the GitHub Web-Frontend or with the commandline using the git commands that GitHub suggests an additional merge commit will be created and commited. This will happen even when git would apply a fast forward merge that would not create that additional merge commit by default.
 
