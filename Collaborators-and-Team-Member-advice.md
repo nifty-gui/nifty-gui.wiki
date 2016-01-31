@@ -8,7 +8,9 @@ This is helpful when one later wants to identify the source of a specific commit
 
 I propose that we make sure that when integrating work of others in the form of pull requests that these commits can be fast-forwarded on the main branch and we reject commits that can't. This will provide us with a cleaner history.
 
-To do this the git merge command that GitHub suggests needs to be changed from using `--no-ff` to `--ff-only`. The latter will make sure that the merge will fail when the merge can't be applied as fast-forward. In that case the original author of the pull request should use rebase to replay his changes on top of his branch and create a new pull request. One way to do that would be to use `git rebase nifty-gui 2.0` for the 2.0 branch of Nifty.
+**To do this the git merge command that GitHub suggests needs to be changed from using `--no-ff` to `--ff-only`.**
+
+The latter will make sure that the merge will fail when the merge can't be applied as fast-forward. In that case the original author of the pull request should use rebase to replay his changes on top of his branch and create a new pull request. One way to do that would be to use `git rebase nifty-gui 2.0` for the 2.0 branch of Nifty.
 
 For completeness here is an example on how to apply a pull request from `mkaring 2.0 branch` without creating an additional merge commit in the main 2.0 branch: 
 
