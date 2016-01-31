@@ -2,6 +2,7 @@
   * [[About]]
   * [[Getting Started]]
   * [[Working from Source]]
+  * [[Collaborators-and-Team-Member-advice]]
   * [[Effects]]
   * [[Rendering]]
   * [[Controls]]
