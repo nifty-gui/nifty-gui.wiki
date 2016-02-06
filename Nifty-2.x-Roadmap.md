@@ -1,0 +1,57 @@
+# Nifty 2.x Roadmap
+
+This is not an actual roadmap but simply a list of things that need to be considered. And of course this is all work in progress and we'll fill in details as we go or as they surface.
+
+We've borrowed the legend from the LWJGL roadmap and adjusted it a bit:
+
+* :white_check_mark: Already implemented, you can use this today (Smaller changes are still possible)
+* :construction: Work-in-progress or partially implemented.
+* :question: Still under discussion. May change or is controversial and may not be implemented at all.
+
+## Features / Goals
+
+* **API matters**
+
+    API decisions are **important!** Which doesn't mean that we'll make always the right decisions :wink: but the Java-API that Nifty provides is important. When being unsure we should leave things out. It's better when we have a small concise API instead of a bigger unclear one. This is especially true for the public API. No more methods that only Nifty is supposed to call internally. **NONE!**
+
+    This sounds naturally of course but it's really tough at times. And it possibly will complicate things (for us, building it). It should not be difficult to use for the API user. Checking the [Nifty 2.x Java Doc](http://nifty-gui.github.io/nifty-gui/nifty/apidocs/index.html) regulary and making sure it is easy to understand should be one of our primary goals.
+
+* **Build a new NiftyNode tree without big hero classes like 1.x Element** :white_check_mark:
+
+    Instead of the big monster classes we used before, like Element the new tree should consist of many smaller more dedicated ones. This way we have one NiftyNode kinda class that does one thing and not multiple.
+
+    There is already a lot of good progress for this one. Eventually it will need some more adjusting.
+
+* **Build a better layout** :white_check_mark:
+
+    @mkaring already did this. This might also need some more work eventually.
+
+* **Textrendering and Layout** :construction:
+
+    We can currently render text using the NiftyCanvas but there are not yet any layouting options available. Some way to layout text would be required.
+
+* **Control Nodes / Grouping** :construction:
+
+    Currently a Nifty scene consist of a lot of NiftyNodes. We'll need some form of abstraction to group many of them and handle them as one "high level" NiftyNode. Like a button, a label, a textfield and so. These nodes are supposed to be able to provide their own tree of NiftyNodes that will - at some point - be merged into the complete scene.
+
+* **Port existing Controls from Nifty 1.x** :construction:
+
+    Nifty 1.x has quite a few controls. Many of them have a seperation of control logic and display logic. Thus this should make it (more or less) easy to port them to Nifty 2.x when we have a Control Node mechanism in place.
+
+* **Handle mouse and keyboard events** :construction:
+
+    There is already some work for that done in the "old-2.0" branch which need to be cleaned up, revisited and brought into the current 2.0 branch.
+
+* **Improve NiftyCanvas rendering** :construction:
+
+    We currently have no fully complete working fillpath implementation.
+
+    We can render pretty anti-aliased lines and build on that we can render curves as well. However there are still some issues with it. Especially when connected lines have a very sharp angle the miter (not sure that's the right word) has to be limited. This is still missing.
+
+* ... there is probably more
+
+    ...
+
+* **World domination**
+
+    TODO Fill in details
