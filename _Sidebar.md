@@ -29,5 +29,5 @@
   * [[Nifty 1.4 LWJGL example (without Maven)]]
   * [[Building Nifty without Maven (Outdated)]]
   * [[Show cases]]
-
   * [[Nifty-2.0]]
+    * [[Nifty 2.x Roadmap]]
