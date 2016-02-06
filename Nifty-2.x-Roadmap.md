@@ -48,10 +48,6 @@ We've borrowed the legend from the LWJGL roadmap and adjusted it a bit:
 
     We can render pretty anti-aliased lines and build on that we can render curves as well. However there are still some issues with it. Especially when connected lines have a very sharp angle the miter (not sure that's the right word) has to be limited. This is still missing.
 
-* ... there is probably more
-
-    ...
-
 * **World domination**
 
     TODO Fill in details
