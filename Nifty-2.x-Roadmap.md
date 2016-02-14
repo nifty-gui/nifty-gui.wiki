@@ -58,3 +58,4 @@ We've borrowed the legend from the LWJGL roadmap and adjusted it a bit:
 * [#350](https://github.com/nifty-gui/nifty-gui/issues/350)
 * [#334](https://github.com/nifty-gui/nifty-gui/issues/334)
 * [#398](https://github.com/nifty-gui/nifty-gui/issues/398)
+* [#413](https://github.com/nifty-gui/nifty-gui/issues/413)
