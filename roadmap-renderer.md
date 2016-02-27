@@ -5,7 +5,9 @@
 * ~~Add antialiased line rendering supporting very wide lines~~ :white_check_mark:
 * ~~Basic filled path support~~ :white_check_mark:
 
-    ~~We currently have no fully complete working fillpath implementation.~~ We have that now and it's antialiased as well! :smile: 
+    ~~We currently have no fully complete working fillpath implementation.~~
+    
+    We have that now and it's antialiased as well! :smile: 
 
 * Improve filled path support, especially allow holes in filled shapes taking the winding order of paths into account
 
