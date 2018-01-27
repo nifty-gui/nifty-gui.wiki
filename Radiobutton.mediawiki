@@ -124,19 +124,19 @@ Create the same RadioButtons with XML:
       <onActive name="border" color="#0008" />
     </effect>
     <panel childLayout="horizontal">
-      <control name="label" text="Option 1" with="60px" />
+      <control name="label" text="Option 1" width="60px" />
       <control name="radioButton" id="option-1" group="RadioGroup-1" />
     </panel>
     <panel childLayout="horizontal">
-      <control name="label" text="Option 2" with="60px" />
+      <control name="label" text="Option 2" width="60px" />
       <control name="radioButton" id="option-2" group="RadioGroup-1" />
     </panel>
     <panel childLayout="horizontal">
-      <control name="label" text="Option 3" with="60px" />
+      <control name="label" text="Option 3" width="60px" />
       <control name="radioButton" id="option-3" group="RadioGroup-1" />
     </panel>
     <panel childLayout="horizontal">
-      <control name="label" text="Option 4" with="60px" />
+      <control name="label" text="Option 4" width="60px" />
       <control name="radioButton" id="option-4" group="RadioGroup-1" />
     </panel>
   </panel>
